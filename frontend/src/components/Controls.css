@@ -1,0 +1,47 @@
+.controls {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+  border-radius: 8px;
+}
+
+.control-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #667eea;
+  color: white;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.control-btn:hover {
+  background: #5568d3;
+  transform: scale(1.1);
+}
+
+.control-btn.disabled {
+  background: #999;
+  opacity: 0.6;
+}
+
+.control-btn.active {
+  background: #27ae60;
+  box-shadow: 0 0 20px rgba(39, 174, 96, 0.5);
+}
+
+.control-btn.end-call {
+  background: #e74c3c;
+}
+
+.control-btn.end-call:hover {
+  background: #c0392b;
+}

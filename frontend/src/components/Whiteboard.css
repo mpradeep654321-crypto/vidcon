@@ -1,0 +1,29 @@
+.whiteboard {
+  position: relative;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.whiteboard canvas {
+  display: block;
+  cursor: crosshair;
+  border: 1px solid #ddd;
+}
+
+.clear-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #e74c3c;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 12px;
+  z-index: 10;
+}
+
+.clear-btn:hover {
+  background: #c0392b;
+}
